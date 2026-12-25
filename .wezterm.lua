@@ -28,6 +28,20 @@ config.colors = {
   },
 }
 
+config.keys = {
+  -- Jump backward one word (Alt+b)
+  {
+    key = 'LeftArrow',
+    mods = 'OPT',
+    action = wezterm.action.SendString '\x1bb',
+  },
+  -- Jump forward one word (Alt+f)
+  {
+    key = 'RightArrow',
+    mods = 'OPT',
+    action = wezterm.action.SendString '\x1bf',
+  },
+}
 --config.default_gui_startup_args = { 'ssh', 'someserver' }
 
 return config
